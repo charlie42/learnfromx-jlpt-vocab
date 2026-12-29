@@ -30,6 +30,7 @@ N5,私,わたし; わたくし,"I, me",yes,N5
 N5,ため; 為,ため,"for the sake of, in order to; because of; good, benefit",yes,N4
 N5,時,とき,"time, when, moment",yes,N3
 N5,物; もの,もの,thing (concrete object),yes,N5
+N5,何か,なにか,"something, anything",yes,N3
 N5,一,いち,one,yes,N5
 N5,今,いま,now,yes,N5
 N5,方,ほう; かた,"direction, side (ほう); person (polite) (かた)",yes,N5
@@ -217,6 +218,7 @@ N5,水,みず,water,yes,N5
 N5,番,ばん,"suffix: number, -th (一番 = number one)",yes,N3
 N5,学校,がっこう,a school,yes,N5
 N5,簡単,かんたん,simple,yes,N4
+N5,なにも; 何も,なにも,nothing,yes,N3
 N5,先生,せんせい,"teacher, professor; master; doctor",yes,N5
 N5,側,がわ,side (as in 右側 = right side),yes,N3
 N5,十一日,じゅういちにち,11th day of the month,no,
@@ -341,6 +343,7 @@ N5,猫,ねこ,cat,yes,N5
 N5,難しい,むずかしい,difficult,yes,N5
 N5,心配,しんぱい,"worry, concern",yes,N3
 N5,一週間,いっしゅうかん,one week,no,
+N5,酒,さけ,"alcohol, sake",yes,N3
 N5,可愛い,かわいい,"cute, adorable",yes,N1
 N5,元気,げんき,"health(y), energetic",yes,N5
 N5,語,ご,"word, language",yes,N3
@@ -532,6 +535,7 @@ N5,シャツ,シャツ,shirt,yes,N5
 N5,ゼロ,ゼロ,zero,yes,N5
 N5,ベッド,ベッド,bed,yes,N5
 N5,ラーメン,ラーメン,ramen; Japanese noodle dish,no,
+N5,お休み,おやすみ,"holiday, day off; good night",yes,N1
 N5,十五分,じゅうごふん,"fifteen minutes, quarter past",no,
 N5,つける; 付ける,つける,"to attach, to add; to turn on (a light etc.)",yes,N5
 N5,兄弟,きょうだい,"siblings (humble), brothers and sisters",yes,N5
@@ -565,6 +569,7 @@ N5,辛い,からい; つらい,"spicy, hot; salty (からい); painful, hard (�
 N5,掃除,そうじ,"cleaning, sweeping",yes,N5
 N5,そっち,そっち,over there,yes,N5
 N5,はっきり; ハッキリ,はっきり,"clearly, plainly, distinctly",yes,N4
+N5,なんで; 何で,なんで,"why?, what for?",yes,N3
 N5,映画館,えいがかん,"movie theater, cinema",yes,N5
 N5,七日,なのか,seven days; seventh day (of the month),yes,N5
 N5,六日,むいか,six days; sixth day of month,yes,N5
@@ -791,6 +796,7 @@ N5,忘れる,わすれる,to forget,yes,N5
 N5,いらいら; イライラ,いらいら,"irritated, annoyed, on edge",yes,N3
 N5,返す,かえす,to return something,yes,N5
 N5,机,つくえ,desk,yes,N5
+N5,スープ,スープ,(Western) soup,yes,N3
 N5,こんばんは,こんばんは,good evening,yes,N2
 N5,金曜日,きんようび,Friday,yes,N5
 N5,狭い,せまい,narrow; not spacious,yes,N5

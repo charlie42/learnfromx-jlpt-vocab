@@ -36,14 +36,14 @@ Where a word has more than one spelling or reading, the CSV separates them with 
 
 | Level | Words | From Waller | Added |
 |---|---|---|---|
-| N5 | 1,091 | 914 | 177 |
-| N4 | 1,489 | 916 | 573 |
-| N3 | 5,561 | 2,517 | 3,044 |
-| N2 | 6,684 | 1,501 | 5,183 |
-| N1 | 3,311 | 1,756 | 1,555 |
+| N5 | 1,097 | 920 | 177 |
+| N4 | 1,492 | 919 | 573 |
+| N3 | 5,557 | 2,514 | 3,043 |
+| N2 | 6,683 | 1,499 | 5,184 |
+| N1 | 3,307 | 1,752 | 1,555 |
 | Total | 18,136 | 7,604 | 10,532 |
 
-Of the 7,604 words from Waller's lists, 5,101 keep his level and we moved 2,503 to a different one. Both levels are in the file.
+Of the 7,604 words from Waller's lists, 5,088 keep his level and we moved 2,516 to a different one. Both levels are in the file.
 
 ## Yomitan dictionary
 
@@ -71,7 +71,7 @@ No. The JLPT has not published an official word list since 2010, so every JLPT v
 
 ### How many words are there at each level?
 
-N5 has 1,091 words. Up to N4 there are 2,580, up to N3 8,141, up to N2 14,825 and up to N1 18,136.
+N5 has 1,097 words. Up to N4 there are 2,589, up to N3 8,146, up to N2 14,829 and up to N1 18,136.
 
 ### Can I import the list into Anki?
 
@@ -79,7 +79,7 @@ Yes. In Anki, choose File, then Import, and pick one of the CSV files. With the 
 
 ### How is it different from Waller's lists?
 
-It has every word from Waller's lists plus 10,532 more, mostly common words from everyday speech. Of Waller's words, 2,503 have a different level here. The files show both levels.
+It has every word from Waller's lists plus 10,532 more, mostly common words from everyday speech. Of Waller's words, 2,516 have a different level here. The files show both levels.
 
 ## License and attribution
 

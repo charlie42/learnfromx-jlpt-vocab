@@ -30,6 +30,7 @@ N5,私,わたし; わたくし,"I, me",yes,N5
 N5,ため; 為,ため,"for the sake of, in order to; because of; good, benefit",yes,N4
 N5,時,とき,"time, when, moment",yes,N3
 N5,物; もの,もの,thing (concrete object),yes,N5
+N5,何か,なにか,"something, anything",yes,N3
 N5,一,いち,one,yes,N5
 N5,今,いま,now,yes,N5
 N5,方,ほう; かた,"direction, side (ほう); person (polite) (かた)",yes,N5
@@ -217,6 +218,7 @@ N5,水,みず,water,yes,N5
 N5,番,ばん,"suffix: number, -th (一番 = number one)",yes,N3
 N5,学校,がっこう,a school,yes,N5
 N5,簡単,かんたん,simple,yes,N4
+N5,なにも; 何も,なにも,nothing,yes,N3
 N5,先生,せんせい,"teacher, professor; master; doctor",yes,N5
 N5,側,がわ,side (as in 右側 = right side),yes,N3
 N5,十一日,じゅういちにち,11th day of the month,no,
@@ -341,6 +343,7 @@ N5,猫,ねこ,cat,yes,N5
 N5,難しい,むずかしい,difficult,yes,N5
 N5,心配,しんぱい,"worry, concern",yes,N3
 N5,一週間,いっしゅうかん,one week,no,
+N5,酒,さけ,"alcohol, sake",yes,N3
 N5,可愛い,かわいい,"cute, adorable",yes,N1
 N5,元気,げんき,"health(y), energetic",yes,N5
 N5,語,ご,"word, language",yes,N3
@@ -532,6 +535,7 @@ N5,シャツ,シャツ,shirt,yes,N5
 N5,ゼロ,ゼロ,zero,yes,N5
 N5,ベッド,ベッド,bed,yes,N5
 N5,ラーメン,ラーメン,ramen; Japanese noodle dish,no,
+N5,お休み,おやすみ,"holiday, day off; good night",yes,N1
 N5,十五分,じゅうごふん,"fifteen minutes, quarter past",no,
 N5,つける; 付ける,つける,"to attach, to add; to turn on (a light etc.)",yes,N5
 N5,兄弟,きょうだい,"siblings (humble), brothers and sisters",yes,N5
@@ -565,6 +569,7 @@ N5,辛い,からい; つらい,"spicy, hot; salty (からい); painful, hard (�
 N5,掃除,そうじ,"cleaning, sweeping",yes,N5
 N5,そっち,そっち,over there,yes,N5
 N5,はっきり; ハッキリ,はっきり,"clearly, plainly, distinctly",yes,N4
+N5,なんで; 何で,なんで,"why?, what for?",yes,N3
 N5,映画館,えいがかん,"movie theater, cinema",yes,N5
 N5,七日,なのか,seven days; seventh day (of the month),yes,N5
 N5,六日,むいか,six days; sixth day of month,yes,N5
@@ -791,6 +796,7 @@ N5,忘れる,わすれる,to forget,yes,N5
 N5,いらいら; イライラ,いらいら,"irritated, annoyed, on edge",yes,N3
 N5,返す,かえす,to return something,yes,N5
 N5,机,つくえ,desk,yes,N5
+N5,スープ,スープ,(Western) soup,yes,N3
 N5,こんばんは,こんばんは,good evening,yes,N2
 N5,金曜日,きんようび,Friday,yes,N5
 N5,狭い,せまい,narrow; not spacious,yes,N5
@@ -1090,6 +1096,7 @@ N5,曇る,くもる,"to become cloudy, to become dim",yes,N5
 N5,お父ちゃん; おとうちゃん,おとうちゃん,"dad, daddy (casual)",no,
 N5,温い,ぬるい,lukewarm,yes,N5
 N5,三時,さんじ,3 o'clock,no,
+N4,なんて; 何て,なんて,"how...!, what...!; things like",yes,N1
 N4,そうそう,そうそう,"that's right, exactly (agreement interjection)",no,
 N4,何人,なんにん,how many people,no,
 N4,何人も,なんにんも,"many people, any number of people",no,
@@ -1110,6 +1117,7 @@ N4,感じ方,かんじかた,"way of feeling, how one feels",no,
 N4,仕事中,しごとちゅう,"while working, in the middle of work",no,
 N4,一本,いっぽん,"one (long, thin thing)",no,
 N4,あ,あ,Ah,yes,N4
+N4,なんか,なんか,"things like, or something; somehow (casual)",yes,N1
 N4,回目,かいめ,"nth time (1st time, 2nd time...)",no,
 N4,一度,いちど,"once, one time",yes,N4
 N4,ほど; 程,ほど,"degree, extent; about (10分ほど = about 10 minutes)",yes,N3
@@ -1210,7 +1218,6 @@ N4,教え方,おしえかた,"way of teaching, how to teach",no,
 N4,イベント,イベント,event,no,
 N4,システム,システム,system,yes,N1
 N4,一般,いっぱん,"general, average",yes,N3
-N4,件,けん,"matter, case, item",yes,N1
 N4,無,む,"nothing, nothingness, zero",yes,N3
 N4,自身,じしん,oneself,yes,N3
 N4,部分,ぶぶん,"portion, section, part",yes,N3
@@ -1224,6 +1231,7 @@ N4,全員,ぜんいん,all members,yes,N3
 N4,ちゃんと,ちゃんと,"perfectly, properly, exactly",yes,N3
 N4,愛,あい,love,yes,N3
 N4,登録,とうろく,"registration, register, record",yes,N1
+N4,そういえば,そういえば,"which reminds me, come to think of it",yes,N2
 N4,計画,けいかく,"plan, project, schedule",yes,N3
 N4,調査,ちょうさ,survey; investigation,yes,N3
 N4,重要,じゅうよう,"important, essential",yes,N3
@@ -1472,6 +1480,7 @@ N4,そろそろ,そろそろ,"gradually, soon",yes,N4
 N4,相談,そうだん,consultation,yes,N3
 N4,始める,はじめる,"to start, to begin",yes,N4
 N4,リスト,リスト,list,no,
+N4,こんなに,こんなに,"so, like this, in this way",yes,N3
 N4,ガス,ガス,gas,yes,N4
 N4,どんどん,どんどん,quickly and steadily; at a rapid pace,yes,N4
 N4,続く,つづく,"to continue, to go on",yes,N4
@@ -1487,6 +1496,7 @@ N4,銀行員,ぎんこういん,"bank employee, bank clerk",no,
 N4,キー,キー,key (physical or metaphorical),no,
 N4,急に,きゅうに,suddenly,yes,N3
 N4,助け,たすけ,assistance,yes,N1
+N4,あら,あら,"oh!, my! (surprise, often feminine)",yes,N1
 N4,交通,こうつう,"traffic, transportation",yes,N4
 N4,しばらく,しばらく,little while,yes,N4
 N4,ルール,ルール,rule,yes,N1
@@ -2370,7 +2380,6 @@ N4,気合い,きあい,"fighting spirit, vigor",no,
 N4,右肩,みぎかた,right shoulder,no,
 N4,ビンゴ,ビンゴ,bingo; got it! (that's right),no,
 N4,マンゴー,マンゴー,mango,no,
-N4,たんす; タンス,たんす,"chest of drawers, dresser",yes,N2
 N4,復習,ふくしゅう,"review (of lessons), revision",yes,N4
 N4,見物,けんぶつ,sightseeing,yes,N4
 N4,お子様,おこさま,child (polite),no,
@@ -2582,7 +2591,6 @@ N4,連れる,つれる,"to lead, to take (a person)",no,
 N3,ないない,ないない,"no way, not at all",no,
 N3,ささ,ささ,"come, come now (urging someone); variant of さあさあ",no,
 N3,そうか,そうか,"I see, is that so",no,
-N3,何か,なにか,"something, anything",yes,N3
 N3,何でも,なんでも,"anything, everything; by all means",yes,N3
 N3,より,より,than; from; more,yes,N5
 N3,日中,にっちゅう,"daytime, broad daylight",yes,N3
@@ -2628,7 +2636,6 @@ N3,可能性,かのうせい,possibility,no,
 N3,社会人,しゃかいじん,"member of society, working adult",no,
 N3,行き,いき; ゆき,going; bound for,yes,N3
 N3,約,やく,"approximately, about, some",yes,N3
-N3,なにも,なにも,nothing,yes,N3
 N3,代目,だいめ,"(counter for) generations, ordinal for succession",no,
 N3,一点,いってん,"one point, a single spot",no,
 N3,人間関係,にんげんかんけい,interpersonal relationships,no,
@@ -2639,6 +2646,7 @@ N3,全,ぜん,"all, whole, entire",no,
 N3,個人的,こじんてき,"personal, individual, private",no,
 N3,その場,そのば,on the spot; at that time and place,no,
 N3,なにより,なにより,"most, best",yes,N1
+N3,件,けん,"matter, case, item",yes,N1
 N3,漫画家,まんがか,"manga artist, cartoonist",no,
 N3,確かに,たしかに,"certainly, surely",no,
 N3,人気者,にんきもの,"popular person, crowd favorite",no,
@@ -2681,7 +2689,6 @@ N3,責任,せきにん,"duty, responsibility",yes,N3
 N3,生まれ,うまれ,"birth, birth-place",yes,N3
 N3,組,くみ,"class, team, set",yes,N3
 N3,契約,けいやく,"contract, compact, agreement",yes,N3
-N3,酒,さけ,"alcohol, sake",yes,N3
 N3,メンバー,メンバー,member,yes,N3
 N3,話題,わだい,"topic, subject",yes,N3
 N3,代表,だいひょう,"representative, delegation",yes,N3
@@ -3094,7 +3101,6 @@ N3,性格,せいかく,"character, personality",yes,N3
 N3,製品,せいひん,"manufactured goods, finished goods",yes,N3
 N3,確実,かくじつ,"certainty, reliability, soundness",yes,N3
 N3,検査,けんさ,"inspection, examination",yes,N3
-N3,こんなに,こんなに,"so, like this, in this way",yes,N3
 N3,桜,さくら,"cherry blossom, cherry tree",yes,N3
 N3,唯一,ゆいいつ,"only, sole, unique",yes,N3
 N3,連れ,つれ,"companion, company",yes,N3
@@ -3357,7 +3363,6 @@ N3,写真館,しゃしんかん,"photo studio, photography studio",no,
 N3,原作,げんさく,original work,yes,N1
 N3,空間,くうかん,"space, room, airspace",yes,N1
 N3,職場,しょくば,workplace,no,
-N3,何で,なんで,"why?, what for?",yes,N3
 N3,質,しつ,"quality, nature (of person)",yes,N3
 N3,住民,じゅうみん,"inhabitants, residents",yes,N3
 N3,噂,うわさ,"rumor, gossip",yes,N3
@@ -4175,7 +4180,6 @@ N3,中間,ちゅうかん,"middle, midway, interim",yes,N2
 N3,ボーナス,ボーナス,bonus,yes,N2
 N3,本社,ほんしゃ,"head office, headquarters",no,
 N3,時刻,じこく,"time, hour",yes,N3
-N3,スープ,スープ,(Western) soup,yes,N3
 N3,過ごす,すごす,"to pass, to spend (time)",yes,N3
 N3,加減,かげん,adjustment; addition and subtraction,yes,N3
 N3,髪の毛,かみのけ,hair (head),yes,N3
@@ -4388,7 +4392,6 @@ N3,梅,うめ,"plum, lowest (of a three-tier ranking system)",yes,N3
 N3,講演,こうえん,"lecture, talk",yes,N3
 N3,国籍; こくせき,こくせき,nationality,yes,N2
 N3,予防,よぼう,"prevention, protection against",yes,N3
-N3,官僚,かんりょう,"bureaucrat, bureaucracy",yes,N1
 N3,務め,つとめ,duty,yes,N3
 N3,徹底,てってい,"thoroughness, completeness",yes,N3
 N3,悩む,なやむ,"to agonize, to be troubled",yes,N3
@@ -5407,6 +5410,7 @@ N3,卑怯,ひきょう,"cowardice, meanness, unfairness",yes,N2
 N3,クーラー,クーラー,air conditioner,yes,N2
 N3,内科,ないか,"internist clinic, internal medicine",yes,N2
 N3,日差し; 日ざし; 陽射,ひざし,"sunlight, rays of the sun",yes,N2
+N3,ご用; 御用,ごよう,"business, errand; (honorific) what do you need?",no,
 N3,酔い,よい,drunkenness; motion sickness,no,
 N3,じっと,じっと,"patiently, quietly",yes,N3
 N3,抱える,かかえる,to hold or carry under or in the arms,yes,N3
@@ -5601,6 +5605,7 @@ N3,思い切って,おもいきって,"resolutely, boldly, without hesitation",n
 N3,スナック,スナック,snack,no,
 N3,トロくさい,とろくさい,"slow, dull, sluggish; colloquial",no,
 N3,弾き,ひき,playing (a stringed instrument),no,
+N3,金魚,きんぎょ,goldfish,yes,N2
 N3,ソックス,ソックス,socks,yes,N1
 N3,移す,うつす,to move (something); to transfer; to pass on (an illness),yes,N3
 N3,咳,せき,cough,yes,N3
@@ -6139,6 +6144,7 @@ N3,敗者,はいしゃ,"loser, defeated party",no,
 N3,空っぽ,からっぽ,"empty, vacant, hollow",yes,N2
 N3,掘る,ほる,"to dig, to excavate",yes,N2
 N3,車道,しゃどう,roadway,no,
+N3,たんす; タンス,たんす,"chest of drawers, dresser",yes,N2
 N3,蜂蜜,はちみつ,honey,yes,N1
 N3,ハンガー,ハンガー,(coat) hanger,yes,N1
 N3,ドーン,ドーン,"boom, bang",no,
@@ -6814,7 +6820,6 @@ N3,知れる,しれる,to be known; えたいの知れない = of unknown nature
 N3,送り出す,おくりだす,"to send out, to dispatch",no,
 N3,正座,せいざ,"formal sitting posture (kneeling, seiza)",no,
 N3,持ち運び,もちはこび,"carrying, portability",no,
-N3,成す,なす,"to accomplish, to achieve",no,
 N3,段落,だんらく,paragraph; also: settling down (一段落),no,
 N3,ノックアウト,ノックアウト,knockout,no,
 N3,流れ星,ながれぼし,"shooting star, falling star",no,
@@ -7596,6 +7601,7 @@ N3,隠し場所,かくしばしょ,hiding place,no,
 N3,一回り,ひとまわり,one round/circuit; one size larger; slightly older,no,
 N3,拭き取る,ふきとる,"to wipe off, to wipe away",no,
 N3,張り合い,はりあい,"worth doing, rewarding; something to compete against",no,
+N3,坊っちゃん; 坊ちゃん,ぼっちゃん,son (of others),yes,N2
 N3,助け合う,たすけあう,"to help each other, to cooperate",no,
 N3,デリカシー,デリカシー,"tact, delicacy, sensitivity",no,
 N3,駆け込む,かけこむ,"to rush into, to run to for refuge",no,
@@ -7898,7 +7904,6 @@ N3,呼び鈴,よびりん,doorbell; call bell,no,
 N3,抜け出る,ぬけでる,"to slip out, to escape",no,
 N3,取り乱す,とりみだす,"to be upset, to lose composure",no,
 N3,ラブシーン,ラブシーン,"love scene, romantic scene",no,
-N3,売り飛ばす,うりとばす,"to sell off, to traffic",no,
 N3,ちぎれる,ちぎれる,"to be torn off, to come apart",no,
 N3,デリシャス,デリシャス,delicious,no,
 N3,バーサス,バーサス,versus,no,
@@ -8184,7 +8189,6 @@ N2,販売,はんばい,"sale, selling, marketing",yes,N3
 N2,攻撃,こうげき,"attack, strike, offensive",yes,N3
 N2,外方,そっぽ,look (or turn) the other way,yes,N1
 N2,時間外,じかんがい,"outside of hours, overtime, after hours",no,
-N2,そういえば,そういえば,"which reminds me, come to think of it",yes,N2
 N2,機能,きのう,"function, faculty",yes,N3
 N2,設定,せってい,"settings, setup; establishing",yes,N1
 N2,あやつ,あやつ,that person/that fellow (archaic/literary pronoun); variant of あいつ,no,
@@ -9225,6 +9229,7 @@ N2,在庫,ざいこ,"stockpile, stock",yes,N1
 N2,独占,どくせん,monopoly,yes,N1
 N2,頻繁,ひんぱん,"frequent, often",yes,N1
 N2,ローズ,ローズ,rose,no,
+N2,官僚,かんりょう,"bureaucrat, bureaucracy",yes,N1
 N2,一旦,いったん,"once, for a moment",yes,N2
 N2,移転,いてん,"moving, transfer",yes,N2
 N2,総理大臣,そうりだいじん,Prime Minister,yes,N2
@@ -10156,7 +10161,6 @@ N2,姪,めい,niece,yes,N2
 N2,懐,ふところ,bosom; inside of one's coat; one's money,no,
 N2,一味,いちみ,gang/group of associates; 一味 = a faction or band,no,
 N2,発散,はっさん,"venting, dissipation, letting off steam",no,
-N2,御用,ごよう,"business, errand; (honorific) what do you need?",no,
 N2,不登校,ふとうこう,"school refusal, truancy (not attending school)",no,
 N2,王道,おうどう,royal road; the orthodox/classic way,no,
 N2,挑発,ちょうはつ,"provocation, instigation",no,
@@ -10362,7 +10366,6 @@ N2,語彙,ごい,"vocabulary, glossary",yes,N1
 N2,連日,れんじつ,every day,yes,N1
 N2,家計,かけい,"household economy, family finances",yes,N1
 N2,ギャング,ギャング,gang,yes,N2
-N2,金魚,きんぎょ,goldfish,yes,N2
 N2,高層,こうそう,"tall, high rise",yes,N2
 N2,持参,じさん,"bringing, taking, carrying",yes,N2
 N2,接する,せっする,to attend to (someone); to associate with,yes,N2
@@ -11969,6 +11972,7 @@ N2,陥没,かんぼつ,"cave-in, depression, fracture (of skull)",no,
 N2,劣悪,れつあく,"inferior, terrible, degraded (conditions)",no,
 N2,楽章,がくしょう,movement (of a musical composition),no,
 N2,すっと,すっと,smoothly; quickly; quietly; (feel) refreshed,yes,N4
+N2,成す,なす,"to accomplish, to achieve",no,
 N2,恨む,うらむ,"to curse, to feel bitter",yes,N2
 N2,うろうろ,うろうろ,"loitering, aimless wandering",yes,N2
 N2,催促,さいそく,"demand, urge (action), press for",yes,N2
@@ -13457,7 +13461,6 @@ N2,かりそめ,かりそめ,"temporary, transient, fleeting",no,
 N2,悠長,ゆうちょう,"leisurely, taking one's time (often implying imprudently slow)",no,
 N2,邪険,じゃけん,"cold-hearted, unkind treatment",no,
 N2,同格,どうかく,"the same rank, equality, apposition",yes,N2
-N2,坊っちゃん,ぼっちゃん,son (of others),yes,N2
 N2,跡取り,あととり,"heir, successor",no,
 N2,妖刀,ようとう,"cursed/bewitched sword, demon blade (妖 + 刀 compound)",no,
 N2,植え付ける,うえつける,"to plant, to instill, to implant (ideas/feelings)",no,
@@ -14156,6 +14159,7 @@ N2,下々,しもじも,"the common people, lower classes, the masses",no,
 N2,即断,そくだん,"immediate decision, snap judgment",no,
 N2,副賞,ふくしょう,"secondary prize, bonus prize",no,
 N2,冬将軍,ふゆしょうぐん,General Winter; severe winter cold (set expression),no,
+N2,売り飛ばす,うりとばす,"to sell off, to traffic",no,
 N2,つれない,つれない,"cold, indifferent, heartless (to someone); callous",no,
 N2,ほんに,ほんに,"truly, really (old-fashioned)",no,
 N2,尾ひれ,おひれ,exaggeration added to a story,no,
@@ -14824,10 +14828,8 @@ N2,手向かう,てむかう,"to resist, to oppose",no,
 N2,ふん縛る,ふんじばる,"to tie up tightly, to bind securely",no,
 N2,聞き及ぶ,ききおよぶ,"to hear of, to have word of",no,
 N2,渡し賃,わたしちん,"ferry fare, crossing fee",no,
-N1,何て,なんて,"how...!, what...!; things like",yes,N1
 N1,何がし,なにがし,a certain (person or amount); so-and-so; some,no,
 N1,えせ; エセ,えせ,"fake, sham, pseudo- (also written 似非)",no,
-N1,なんか,なんか,"things like, or something; somehow (casual)",yes,N1
 N1,なんなり,なんなり,"anything, whatever",yes,N1
 N1,一別,いちべつ,parting,yes,N1
 N1,次手,つぎて,next move (shogi/strategy context),no,
@@ -14846,11 +14848,9 @@ N1,そなた,そなた,you (archaic),no,
 N1,うすら,うすら,"faintly, vaguely (pejorative prefix); thin, sparse",no,
 N1,合気,あいき,aiki; blending with opponent's force (martial arts),no,
 N1,強,きょう,a little over (after a number),no,
-N1,あら,あら,"oh!, my! (surprise, often feminine)",yes,N1
 N1,旧事,くじ,"past events, bygones",yes,N1
 N1,絵面,えづら,"visual impression, the look of a scene",no,
 N1,白々,しらじら,glaringly obvious (as a lie); 白々しい root form,no,
-N1,お休み,おやすみ,"holiday, day off; good night",yes,N1
 N1,こうべ,こうべ,head (literary),no,
 N1,社会悪,しゃかいあく,"social evil, societal ill",no,
 N1,閲覧,えつらん,"inspection, reference, browse",yes,N1

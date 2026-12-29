@@ -1,4 +1,5 @@
 ﻿level,kanji,reading,meaning,in_waller,waller_level
+N4,なんて; 何て,なんて,"how...!, what...!; things like",yes,N1
 N4,そうそう,そうそう,"that's right, exactly (agreement interjection)",no,
 N4,何人,なんにん,how many people,no,
 N4,何人も,なんにんも,"many people, any number of people",no,
@@ -19,6 +20,7 @@ N4,感じ方,かんじかた,"way of feeling, how one feels",no,
 N4,仕事中,しごとちゅう,"while working, in the middle of work",no,
 N4,一本,いっぽん,"one (long, thin thing)",no,
 N4,あ,あ,Ah,yes,N4
+N4,なんか,なんか,"things like, or something; somehow (casual)",yes,N1
 N4,回目,かいめ,"nth time (1st time, 2nd time...)",no,
 N4,一度,いちど,"once, one time",yes,N4
 N4,ほど; 程,ほど,"degree, extent; about (10分ほど = about 10 minutes)",yes,N3
@@ -119,7 +121,6 @@ N4,教え方,おしえかた,"way of teaching, how to teach",no,
 N4,イベント,イベント,event,no,
 N4,システム,システム,system,yes,N1
 N4,一般,いっぱん,"general, average",yes,N3
-N4,件,けん,"matter, case, item",yes,N1
 N4,無,む,"nothing, nothingness, zero",yes,N3
 N4,自身,じしん,oneself,yes,N3
 N4,部分,ぶぶん,"portion, section, part",yes,N3
@@ -133,6 +134,7 @@ N4,全員,ぜんいん,all members,yes,N3
 N4,ちゃんと,ちゃんと,"perfectly, properly, exactly",yes,N3
 N4,愛,あい,love,yes,N3
 N4,登録,とうろく,"registration, register, record",yes,N1
+N4,そういえば,そういえば,"which reminds me, come to think of it",yes,N2
 N4,計画,けいかく,"plan, project, schedule",yes,N3
 N4,調査,ちょうさ,survey; investigation,yes,N3
 N4,重要,じゅうよう,"important, essential",yes,N3
@@ -381,6 +383,7 @@ N4,そろそろ,そろそろ,"gradually, soon",yes,N4
 N4,相談,そうだん,consultation,yes,N3
 N4,始める,はじめる,"to start, to begin",yes,N4
 N4,リスト,リスト,list,no,
+N4,こんなに,こんなに,"so, like this, in this way",yes,N3
 N4,ガス,ガス,gas,yes,N4
 N4,どんどん,どんどん,quickly and steadily; at a rapid pace,yes,N4
 N4,続く,つづく,"to continue, to go on",yes,N4
@@ -396,6 +399,7 @@ N4,銀行員,ぎんこういん,"bank employee, bank clerk",no,
 N4,キー,キー,key (physical or metaphorical),no,
 N4,急に,きゅうに,suddenly,yes,N3
 N4,助け,たすけ,assistance,yes,N1
+N4,あら,あら,"oh!, my! (surprise, often feminine)",yes,N1
 N4,交通,こうつう,"traffic, transportation",yes,N4
 N4,しばらく,しばらく,little while,yes,N4
 N4,ルール,ルール,rule,yes,N1
@@ -1279,7 +1283,6 @@ N4,気合い,きあい,"fighting spirit, vigor",no,
 N4,右肩,みぎかた,right shoulder,no,
 N4,ビンゴ,ビンゴ,bingo; got it! (that's right),no,
 N4,マンゴー,マンゴー,mango,no,
-N4,たんす; タンス,たんす,"chest of drawers, dresser",yes,N2
 N4,復習,ふくしゅう,"review (of lessons), revision",yes,N4
 N4,見物,けんぶつ,sightseeing,yes,N4
 N4,お子様,おこさま,child (polite),no,

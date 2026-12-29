@@ -386,6 +386,18 @@
  {
   "level": "N5",
   "kanji": [
+   "何か"
+  ],
+  "reading": [
+   "なにか"
+  ],
+  "meaning": "something, anything",
+  "in_waller": "yes",
+  "waller_level": "N3"
+ },
+ {
+  "level": "N5",
+  "kanji": [
    "一"
   ],
   "reading": [
@@ -2680,6 +2692,19 @@
  {
   "level": "N5",
   "kanji": [
+   "なにも",
+   "何も"
+  ],
+  "reading": [
+   "なにも"
+  ],
+  "meaning": "nothing",
+  "in_waller": "yes",
+  "waller_level": "N3"
+ },
+ {
+  "level": "N5",
+  "kanji": [
    "先生"
   ],
   "reading": [
@@ -4190,6 +4215,18 @@
   "meaning": "one week",
   "in_waller": "no",
   "waller_level": ""
+ },
+ {
+  "level": "N5",
+  "kanji": [
+   "酒"
+  ],
+  "reading": [
+   "さけ"
+  ],
+  "meaning": "alcohol, sake",
+  "in_waller": "yes",
+  "waller_level": "N3"
  },
  {
   "level": "N5",
@@ -6505,6 +6542,18 @@
  {
   "level": "N5",
   "kanji": [
+   "お休み"
+  ],
+  "reading": [
+   "おやすみ"
+  ],
+  "meaning": "holiday, day off; good night",
+  "in_waller": "yes",
+  "waller_level": "N1"
+ },
+ {
+  "level": "N5",
+  "kanji": [
    "十五分"
   ],
   "reading": [
@@ -6903,6 +6952,19 @@
   "meaning": "clearly, plainly, distinctly",
   "in_waller": "yes",
   "waller_level": "N4"
+ },
+ {
+  "level": "N5",
+  "kanji": [
+   "なんで",
+   "何で"
+  ],
+  "reading": [
+   "なんで"
+  ],
+  "meaning": "why?, what for?",
+  "in_waller": "yes",
+  "waller_level": "N3"
  },
  {
   "level": "N5",
@@ -9637,6 +9699,18 @@
   "meaning": "desk",
   "in_waller": "yes",
   "waller_level": "N5"
+ },
+ {
+  "level": "N5",
+  "kanji": [
+   "スープ"
+  ],
+  "reading": [
+   "スープ"
+  ],
+  "meaning": "(Western) soup",
+  "in_waller": "yes",
+  "waller_level": "N3"
  },
  {
   "level": "N5",
@@ -13275,6 +13349,19 @@
  {
   "level": "N4",
   "kanji": [
+   "なんて",
+   "何て"
+  ],
+  "reading": [
+   "なんて"
+  ],
+  "meaning": "how...!, what...!; things like",
+  "in_waller": "yes",
+  "waller_level": "N1"
+ },
+ {
+  "level": "N4",
+  "kanji": [
    "そうそう"
   ],
   "reading": [
@@ -13511,6 +13598,18 @@
   "meaning": "Ah",
   "in_waller": "yes",
   "waller_level": "N4"
+ },
+ {
+  "level": "N4",
+  "kanji": [
+   "なんか"
+  ],
+  "reading": [
+   "なんか"
+  ],
+  "meaning": "things like, or something; somehow (casual)",
+  "in_waller": "yes",
+  "waller_level": "N1"
  },
  {
   "level": "N4",
@@ -14724,18 +14823,6 @@
  {
   "level": "N4",
   "kanji": [
-   "件"
-  ],
-  "reading": [
-   "けん"
-  ],
-  "meaning": "matter, case, item",
-  "in_waller": "yes",
-  "waller_level": "N1"
- },
- {
-  "level": "N4",
-  "kanji": [
    "無"
   ],
   "reading": [
@@ -14889,6 +14976,18 @@
   "meaning": "registration, register, record",
   "in_waller": "yes",
   "waller_level": "N1"
+ },
+ {
+  "level": "N4",
+  "kanji": [
+   "そういえば"
+  ],
+  "reading": [
+   "そういえば"
+  ],
+  "meaning": "which reminds me, come to think of it",
+  "in_waller": "yes",
+  "waller_level": "N2"
  },
  {
   "level": "N4",
@@ -17891,6 +17990,18 @@
  {
   "level": "N4",
   "kanji": [
+   "こんなに"
+  ],
+  "reading": [
+   "こんなに"
+  ],
+  "meaning": "so, like this, in this way",
+  "in_waller": "yes",
+  "waller_level": "N3"
+ },
+ {
+  "level": "N4",
+  "kanji": [
    "ガス"
   ],
   "reading": [
@@ -18065,6 +18176,18 @@
    "たすけ"
   ],
   "meaning": "assistance",
+  "in_waller": "yes",
+  "waller_level": "N1"
+ },
+ {
+  "level": "N4",
+  "kanji": [
+   "あら"
+  ],
+  "reading": [
+   "あら"
+  ],
+  "meaning": "oh!, my! (surprise, often feminine)",
   "in_waller": "yes",
   "waller_level": "N1"
  },
@@ -28752,19 +28875,6 @@
  {
   "level": "N4",
   "kanji": [
-   "たんす",
-   "タンス"
-  ],
-  "reading": [
-   "たんす"
-  ],
-  "meaning": "chest of drawers, dresser",
-  "in_waller": "yes",
-  "waller_level": "N2"
- },
- {
-  "level": "N4",
-  "kanji": [
    "復習"
   ],
   "reading": [
@@ -31307,18 +31417,6 @@
  {
   "level": "N3",
   "kanji": [
-   "何か"
-  ],
-  "reading": [
-   "なにか"
-  ],
-  "meaning": "something, anything",
-  "in_waller": "yes",
-  "waller_level": "N3"
- },
- {
-  "level": "N3",
-  "kanji": [
    "何でも"
   ],
   "reading": [
@@ -31867,18 +31965,6 @@
  {
   "level": "N3",
   "kanji": [
-   "なにも"
-  ],
-  "reading": [
-   "なにも"
-  ],
-  "meaning": "nothing",
-  "in_waller": "yes",
-  "waller_level": "N3"
- },
- {
-  "level": "N3",
-  "kanji": [
    "代目"
   ],
   "reading": [
@@ -31994,6 +32080,18 @@
    "なにより"
   ],
   "meaning": "most, best",
+  "in_waller": "yes",
+  "waller_level": "N1"
+ },
+ {
+  "level": "N3",
+  "kanji": [
+   "件"
+  ],
+  "reading": [
+   "けん"
+  ],
+  "meaning": "matter, case, item",
   "in_waller": "yes",
   "waller_level": "N1"
  },
@@ -32499,18 +32597,6 @@
    "けいやく"
   ],
   "meaning": "contract, compact, agreement",
-  "in_waller": "yes",
-  "waller_level": "N3"
- },
- {
-  "level": "N3",
-  "kanji": [
-   "酒"
-  ],
-  "reading": [
-   "さけ"
-  ],
-  "meaning": "alcohol, sake",
   "in_waller": "yes",
   "waller_level": "N3"
  },
@@ -37478,18 +37564,6 @@
  {
   "level": "N3",
   "kanji": [
-   "こんなに"
-  ],
-  "reading": [
-   "こんなに"
-  ],
-  "meaning": "so, like this, in this way",
-  "in_waller": "yes",
-  "waller_level": "N3"
- },
- {
-  "level": "N3",
-  "kanji": [
    "桜"
   ],
   "reading": [
@@ -40634,18 +40708,6 @@
   "meaning": "workplace",
   "in_waller": "no",
   "waller_level": ""
- },
- {
-  "level": "N3",
-  "kanji": [
-   "何で"
-  ],
-  "reading": [
-   "なんで"
-  ],
-  "meaning": "why?, what for?",
-  "in_waller": "yes",
-  "waller_level": "N3"
  },
  {
   "level": "N3",
@@ -50487,18 +50549,6 @@
  {
   "level": "N3",
   "kanji": [
-   "スープ"
-  ],
-  "reading": [
-   "スープ"
-  ],
-  "meaning": "(Western) soup",
-  "in_waller": "yes",
-  "waller_level": "N3"
- },
- {
-  "level": "N3",
-  "kanji": [
    "過ごす"
   ],
   "reading": [
@@ -53051,18 +53101,6 @@
   "meaning": "prevention, protection against",
   "in_waller": "yes",
   "waller_level": "N3"
- },
- {
-  "level": "N3",
-  "kanji": [
-   "官僚"
-  ],
-  "reading": [
-   "かんりょう"
-  ],
-  "meaning": "bureaucrat, bureaucracy",
-  "in_waller": "yes",
-  "waller_level": "N1"
  },
  {
   "level": "N3",
@@ -65326,6 +65364,19 @@
  {
   "level": "N3",
   "kanji": [
+   "ご用",
+   "御用"
+  ],
+  "reading": [
+   "ごよう"
+  ],
+  "meaning": "business, errand; (honorific) what do you need?",
+  "in_waller": "no",
+  "waller_level": ""
+ },
+ {
+  "level": "N3",
+  "kanji": [
    "酔い"
   ],
   "reading": [
@@ -67661,6 +67712,18 @@
   "meaning": "playing (a stringed instrument)",
   "in_waller": "no",
   "waller_level": ""
+ },
+ {
+  "level": "N3",
+  "kanji": [
+   "金魚"
+  ],
+  "reading": [
+   "きんぎょ"
+  ],
+  "meaning": "goldfish",
+  "in_waller": "yes",
+  "waller_level": "N2"
  },
  {
   "level": "N3",
@@ -74143,6 +74206,19 @@
   "meaning": "roadway",
   "in_waller": "no",
   "waller_level": ""
+ },
+ {
+  "level": "N3",
+  "kanji": [
+   "たんす",
+   "タンス"
+  ],
+  "reading": [
+   "たんす"
+  ],
+  "meaning": "chest of drawers, dresser",
+  "in_waller": "yes",
+  "waller_level": "N2"
  },
  {
   "level": "N3",
@@ -82283,18 +82359,6 @@
    "もちはこび"
   ],
   "meaning": "carrying, portability",
-  "in_waller": "no",
-  "waller_level": ""
- },
- {
-  "level": "N3",
-  "kanji": [
-   "成す"
-  ],
-  "reading": [
-   "なす"
-  ],
-  "meaning": "to accomplish, to achieve",
   "in_waller": "no",
   "waller_level": ""
  },
@@ -91707,6 +91771,19 @@
  {
   "level": "N3",
   "kanji": [
+   "坊っちゃん",
+   "坊ちゃん"
+  ],
+  "reading": [
+   "ぼっちゃん"
+  ],
+  "meaning": "son (of others)",
+  "in_waller": "yes",
+  "waller_level": "N2"
+ },
+ {
+  "level": "N3",
+  "kanji": [
    "助け合う"
   ],
   "reading": [
@@ -95346,18 +95423,6 @@
  {
   "level": "N3",
   "kanji": [
-   "売り飛ばす"
-  ],
-  "reading": [
-   "うりとばす"
-  ],
-  "meaning": "to sell off, to traffic",
-  "in_waller": "no",
-  "waller_level": ""
- },
- {
-  "level": "N3",
-  "kanji": [
    "ちぎれる"
   ],
   "reading": [
@@ -98780,18 +98845,6 @@
   "meaning": "outside of hours, overtime, after hours",
   "in_waller": "no",
   "waller_level": ""
- },
- {
-  "level": "N2",
-  "kanji": [
-   "そういえば"
-  ],
-  "reading": [
-   "そういえば"
-  ],
-  "meaning": "which reminds me, come to think of it",
-  "in_waller": "yes",
-  "waller_level": "N2"
  },
  {
   "level": "N2",
@@ -111290,6 +111343,18 @@
  {
   "level": "N2",
   "kanji": [
+   "官僚"
+  ],
+  "reading": [
+   "かんりょう"
+  ],
+  "meaning": "bureaucrat, bureaucracy",
+  "in_waller": "yes",
+  "waller_level": "N1"
+ },
+ {
+  "level": "N2",
+  "kanji": [
    "一旦"
   ],
   "reading": [
@@ -122470,18 +122535,6 @@
  {
   "level": "N2",
   "kanji": [
-   "御用"
-  ],
-  "reading": [
-   "ごよう"
-  ],
-  "meaning": "business, errand; (honorific) what do you need?",
-  "in_waller": "no",
-  "waller_level": ""
- },
- {
-  "level": "N2",
-  "kanji": [
    "不登校"
   ],
   "reading": [
@@ -124937,18 +124990,6 @@
    "ギャング"
   ],
   "meaning": "gang",
-  "in_waller": "yes",
-  "waller_level": "N2"
- },
- {
-  "level": "N2",
-  "kanji": [
-   "金魚"
-  ],
-  "reading": [
-   "きんぎょ"
-  ],
-  "meaning": "goldfish",
   "in_waller": "yes",
   "waller_level": "N2"
  },
@@ -144251,6 +144292,18 @@
  {
   "level": "N2",
   "kanji": [
+   "成す"
+  ],
+  "reading": [
+   "なす"
+  ],
+  "meaning": "to accomplish, to achieve",
+  "in_waller": "no",
+  "waller_level": ""
+ },
+ {
+  "level": "N2",
+  "kanji": [
    "恨む"
   ],
   "reading": [
@@ -162126,18 +162179,6 @@
  {
   "level": "N2",
   "kanji": [
-   "坊っちゃん"
-  ],
-  "reading": [
-   "ぼっちゃん"
-  ],
-  "meaning": "son (of others)",
-  "in_waller": "yes",
-  "waller_level": "N2"
- },
- {
-  "level": "N2",
-  "kanji": [
    "跡取り"
   ],
   "reading": [
@@ -170531,6 +170572,18 @@
  {
   "level": "N2",
   "kanji": [
+   "売り飛ばす"
+  ],
+  "reading": [
+   "うりとばす"
+  ],
+  "meaning": "to sell off, to traffic",
+  "in_waller": "no",
+  "waller_level": ""
+ },
+ {
+  "level": "N2",
+  "kanji": [
    "つれない"
   ],
   "reading": [
@@ -178559,18 +178612,6 @@
  {
   "level": "N1",
   "kanji": [
-   "何て"
-  ],
-  "reading": [
-   "なんて"
-  ],
-  "meaning": "how...!, what...!; things like",
-  "in_waller": "yes",
-  "waller_level": "N1"
- },
- {
-  "level": "N1",
-  "kanji": [
    "何がし"
   ],
   "reading": [
@@ -178592,18 +178633,6 @@
   "meaning": "fake, sham, pseudo- (also written 似非)",
   "in_waller": "no",
   "waller_level": ""
- },
- {
-  "level": "N1",
-  "kanji": [
-   "なんか"
-  ],
-  "reading": [
-   "なんか"
-  ],
-  "meaning": "things like, or something; somehow (casual)",
-  "in_waller": "yes",
-  "waller_level": "N1"
  },
  {
   "level": "N1",
@@ -178824,18 +178853,6 @@
  {
   "level": "N1",
   "kanji": [
-   "あら"
-  ],
-  "reading": [
-   "あら"
-  ],
-  "meaning": "oh!, my! (surprise, often feminine)",
-  "in_waller": "yes",
-  "waller_level": "N1"
- },
- {
-  "level": "N1",
-  "kanji": [
    "旧事"
   ],
   "reading": [
@@ -178868,18 +178885,6 @@
   "meaning": "glaringly obvious (as a lie); 白々しい root form",
   "in_waller": "no",
   "waller_level": ""
- },
- {
-  "level": "N1",
-  "kanji": [
-   "お休み"
-  ],
-  "reading": [
-   "おやすみ"
-  ],
-  "meaning": "holiday, day off; good night",
-  "in_waller": "yes",
-  "waller_level": "N1"
  },
  {
   "level": "N1",

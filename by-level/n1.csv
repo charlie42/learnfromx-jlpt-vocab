@@ -1,8 +1,6 @@
 ﻿level,kanji,reading,meaning,in_waller,waller_level
-N1,何て,なんて,"how...!, what...!; things like",yes,N1
 N1,何がし,なにがし,a certain (person or amount); so-and-so; some,no,
 N1,えせ; エセ,えせ,"fake, sham, pseudo- (also written 似非)",no,
-N1,なんか,なんか,"things like, or something; somehow (casual)",yes,N1
 N1,なんなり,なんなり,"anything, whatever",yes,N1
 N1,一別,いちべつ,parting,yes,N1
 N1,次手,つぎて,next move (shogi/strategy context),no,
@@ -21,11 +19,9 @@ N1,そなた,そなた,you (archaic),no,
 N1,うすら,うすら,"faintly, vaguely (pejorative prefix); thin, sparse",no,
 N1,合気,あいき,aiki; blending with opponent's force (martial arts),no,
 N1,強,きょう,a little over (after a number),no,
-N1,あら,あら,"oh!, my! (surprise, often feminine)",yes,N1
 N1,旧事,くじ,"past events, bygones",yes,N1
 N1,絵面,えづら,"visual impression, the look of a scene",no,
 N1,白々,しらじら,glaringly obvious (as a lie); 白々しい root form,no,
-N1,お休み,おやすみ,"holiday, day off; good night",yes,N1
 N1,こうべ,こうべ,head (literary),no,
 N1,社会悪,しゃかいあく,"social evil, societal ill",no,
 N1,閲覧,えつらん,"inspection, reference, browse",yes,N1

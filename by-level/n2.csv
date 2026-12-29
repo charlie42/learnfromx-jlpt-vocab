@@ -43,7 +43,6 @@ N2,販売,はんばい,"sale, selling, marketing",yes,N3
 N2,攻撃,こうげき,"attack, strike, offensive",yes,N3
 N2,外方,そっぽ,look (or turn) the other way,yes,N1
 N2,時間外,じかんがい,"outside of hours, overtime, after hours",no,
-N2,そういえば,そういえば,"which reminds me, come to think of it",yes,N2
 N2,機能,きのう,"function, faculty",yes,N3
 N2,設定,せってい,"settings, setup; establishing",yes,N1
 N2,あやつ,あやつ,that person/that fellow (archaic/literary pronoun); variant of あいつ,no,
@@ -1084,6 +1083,7 @@ N2,在庫,ざいこ,"stockpile, stock",yes,N1
 N2,独占,どくせん,monopoly,yes,N1
 N2,頻繁,ひんぱん,"frequent, often",yes,N1
 N2,ローズ,ローズ,rose,no,
+N2,官僚,かんりょう,"bureaucrat, bureaucracy",yes,N1
 N2,一旦,いったん,"once, for a moment",yes,N2
 N2,移転,いてん,"moving, transfer",yes,N2
 N2,総理大臣,そうりだいじん,Prime Minister,yes,N2
@@ -2015,7 +2015,6 @@ N2,姪,めい,niece,yes,N2
 N2,懐,ふところ,bosom; inside of one's coat; one's money,no,
 N2,一味,いちみ,gang/group of associates; 一味 = a faction or band,no,
 N2,発散,はっさん,"venting, dissipation, letting off steam",no,
-N2,御用,ごよう,"business, errand; (honorific) what do you need?",no,
 N2,不登校,ふとうこう,"school refusal, truancy (not attending school)",no,
 N2,王道,おうどう,royal road; the orthodox/classic way,no,
 N2,挑発,ちょうはつ,"provocation, instigation",no,
@@ -2221,7 +2220,6 @@ N2,語彙,ごい,"vocabulary, glossary",yes,N1
 N2,連日,れんじつ,every day,yes,N1
 N2,家計,かけい,"household economy, family finances",yes,N1
 N2,ギャング,ギャング,gang,yes,N2
-N2,金魚,きんぎょ,goldfish,yes,N2
 N2,高層,こうそう,"tall, high rise",yes,N2
 N2,持参,じさん,"bringing, taking, carrying",yes,N2
 N2,接する,せっする,to attend to (someone); to associate with,yes,N2
@@ -3828,6 +3826,7 @@ N2,陥没,かんぼつ,"cave-in, depression, fracture (of skull)",no,
 N2,劣悪,れつあく,"inferior, terrible, degraded (conditions)",no,
 N2,楽章,がくしょう,movement (of a musical composition),no,
 N2,すっと,すっと,smoothly; quickly; quietly; (feel) refreshed,yes,N4
+N2,成す,なす,"to accomplish, to achieve",no,
 N2,恨む,うらむ,"to curse, to feel bitter",yes,N2
 N2,うろうろ,うろうろ,"loitering, aimless wandering",yes,N2
 N2,催促,さいそく,"demand, urge (action), press for",yes,N2
@@ -5316,7 +5315,6 @@ N2,かりそめ,かりそめ,"temporary, transient, fleeting",no,
 N2,悠長,ゆうちょう,"leisurely, taking one's time (often implying imprudently slow)",no,
 N2,邪険,じゃけん,"cold-hearted, unkind treatment",no,
 N2,同格,どうかく,"the same rank, equality, apposition",yes,N2
-N2,坊っちゃん,ぼっちゃん,son (of others),yes,N2
 N2,跡取り,あととり,"heir, successor",no,
 N2,妖刀,ようとう,"cursed/bewitched sword, demon blade (妖 + 刀 compound)",no,
 N2,植え付ける,うえつける,"to plant, to instill, to implant (ideas/feelings)",no,
@@ -6015,6 +6013,7 @@ N2,下々,しもじも,"the common people, lower classes, the masses",no,
 N2,即断,そくだん,"immediate decision, snap judgment",no,
 N2,副賞,ふくしょう,"secondary prize, bonus prize",no,
 N2,冬将軍,ふゆしょうぐん,General Winter; severe winter cold (set expression),no,
+N2,売り飛ばす,うりとばす,"to sell off, to traffic",no,
 N2,つれない,つれない,"cold, indifferent, heartless (to someone); callous",no,
 N2,ほんに,ほんに,"truly, really (old-fashioned)",no,
 N2,尾ひれ,おひれ,exaggeration added to a story,no,

@@ -2,7 +2,6 @@
 N3,ないない,ないない,"no way, not at all",no,
 N3,ささ,ささ,"come, come now (urging someone); variant of さあさあ",no,
 N3,そうか,そうか,"I see, is that so",no,
-N3,何か,なにか,"something, anything",yes,N3
 N3,何でも,なんでも,"anything, everything; by all means",yes,N3
 N3,より,より,than; from; more,yes,N5
 N3,日中,にっちゅう,"daytime, broad daylight",yes,N3
@@ -48,7 +47,6 @@ N3,可能性,かのうせい,possibility,no,
 N3,社会人,しゃかいじん,"member of society, working adult",no,
 N3,行き,いき; ゆき,going; bound for,yes,N3
 N3,約,やく,"approximately, about, some",yes,N3
-N3,なにも,なにも,nothing,yes,N3
 N3,代目,だいめ,"(counter for) generations, ordinal for succession",no,
 N3,一点,いってん,"one point, a single spot",no,
 N3,人間関係,にんげんかんけい,interpersonal relationships,no,
@@ -59,6 +57,7 @@ N3,全,ぜん,"all, whole, entire",no,
 N3,個人的,こじんてき,"personal, individual, private",no,
 N3,その場,そのば,on the spot; at that time and place,no,
 N3,なにより,なにより,"most, best",yes,N1
+N3,件,けん,"matter, case, item",yes,N1
 N3,漫画家,まんがか,"manga artist, cartoonist",no,
 N3,確かに,たしかに,"certainly, surely",no,
 N3,人気者,にんきもの,"popular person, crowd favorite",no,
@@ -101,7 +100,6 @@ N3,責任,せきにん,"duty, responsibility",yes,N3
 N3,生まれ,うまれ,"birth, birth-place",yes,N3
 N3,組,くみ,"class, team, set",yes,N3
 N3,契約,けいやく,"contract, compact, agreement",yes,N3
-N3,酒,さけ,"alcohol, sake",yes,N3
 N3,メンバー,メンバー,member,yes,N3
 N3,話題,わだい,"topic, subject",yes,N3
 N3,代表,だいひょう,"representative, delegation",yes,N3
@@ -514,7 +512,6 @@ N3,性格,せいかく,"character, personality",yes,N3
 N3,製品,せいひん,"manufactured goods, finished goods",yes,N3
 N3,確実,かくじつ,"certainty, reliability, soundness",yes,N3
 N3,検査,けんさ,"inspection, examination",yes,N3
-N3,こんなに,こんなに,"so, like this, in this way",yes,N3
 N3,桜,さくら,"cherry blossom, cherry tree",yes,N3
 N3,唯一,ゆいいつ,"only, sole, unique",yes,N3
 N3,連れ,つれ,"companion, company",yes,N3
@@ -777,7 +774,6 @@ N3,写真館,しゃしんかん,"photo studio, photography studio",no,
 N3,原作,げんさく,original work,yes,N1
 N3,空間,くうかん,"space, room, airspace",yes,N1
 N3,職場,しょくば,workplace,no,
-N3,何で,なんで,"why?, what for?",yes,N3
 N3,質,しつ,"quality, nature (of person)",yes,N3
 N3,住民,じゅうみん,"inhabitants, residents",yes,N3
 N3,噂,うわさ,"rumor, gossip",yes,N3
@@ -1595,7 +1591,6 @@ N3,中間,ちゅうかん,"middle, midway, interim",yes,N2
 N3,ボーナス,ボーナス,bonus,yes,N2
 N3,本社,ほんしゃ,"head office, headquarters",no,
 N3,時刻,じこく,"time, hour",yes,N3
-N3,スープ,スープ,(Western) soup,yes,N3
 N3,過ごす,すごす,"to pass, to spend (time)",yes,N3
 N3,加減,かげん,adjustment; addition and subtraction,yes,N3
 N3,髪の毛,かみのけ,hair (head),yes,N3
@@ -1808,7 +1803,6 @@ N3,梅,うめ,"plum, lowest (of a three-tier ranking system)",yes,N3
 N3,講演,こうえん,"lecture, talk",yes,N3
 N3,国籍; こくせき,こくせき,nationality,yes,N2
 N3,予防,よぼう,"prevention, protection against",yes,N3
-N3,官僚,かんりょう,"bureaucrat, bureaucracy",yes,N1
 N3,務め,つとめ,duty,yes,N3
 N3,徹底,てってい,"thoroughness, completeness",yes,N3
 N3,悩む,なやむ,"to agonize, to be troubled",yes,N3
@@ -2827,6 +2821,7 @@ N3,卑怯,ひきょう,"cowardice, meanness, unfairness",yes,N2
 N3,クーラー,クーラー,air conditioner,yes,N2
 N3,内科,ないか,"internist clinic, internal medicine",yes,N2
 N3,日差し; 日ざし; 陽射,ひざし,"sunlight, rays of the sun",yes,N2
+N3,ご用; 御用,ごよう,"business, errand; (honorific) what do you need?",no,
 N3,酔い,よい,drunkenness; motion sickness,no,
 N3,じっと,じっと,"patiently, quietly",yes,N3
 N3,抱える,かかえる,to hold or carry under or in the arms,yes,N3
@@ -3021,6 +3016,7 @@ N3,思い切って,おもいきって,"resolutely, boldly, without hesitation",n
 N3,スナック,スナック,snack,no,
 N3,トロくさい,とろくさい,"slow, dull, sluggish; colloquial",no,
 N3,弾き,ひき,playing (a stringed instrument),no,
+N3,金魚,きんぎょ,goldfish,yes,N2
 N3,ソックス,ソックス,socks,yes,N1
 N3,移す,うつす,to move (something); to transfer; to pass on (an illness),yes,N3
 N3,咳,せき,cough,yes,N3
@@ -3559,6 +3555,7 @@ N3,敗者,はいしゃ,"loser, defeated party",no,
 N3,空っぽ,からっぽ,"empty, vacant, hollow",yes,N2
 N3,掘る,ほる,"to dig, to excavate",yes,N2
 N3,車道,しゃどう,roadway,no,
+N3,たんす; タンス,たんす,"chest of drawers, dresser",yes,N2
 N3,蜂蜜,はちみつ,honey,yes,N1
 N3,ハンガー,ハンガー,(coat) hanger,yes,N1
 N3,ドーン,ドーン,"boom, bang",no,
@@ -4234,7 +4231,6 @@ N3,知れる,しれる,to be known; えたいの知れない = of unknown nature
 N3,送り出す,おくりだす,"to send out, to dispatch",no,
 N3,正座,せいざ,"formal sitting posture (kneeling, seiza)",no,
 N3,持ち運び,もちはこび,"carrying, portability",no,
-N3,成す,なす,"to accomplish, to achieve",no,
 N3,段落,だんらく,paragraph; also: settling down (一段落),no,
 N3,ノックアウト,ノックアウト,knockout,no,
 N3,流れ星,ながれぼし,"shooting star, falling star",no,
@@ -5016,6 +5012,7 @@ N3,隠し場所,かくしばしょ,hiding place,no,
 N3,一回り,ひとまわり,one round/circuit; one size larger; slightly older,no,
 N3,拭き取る,ふきとる,"to wipe off, to wipe away",no,
 N3,張り合い,はりあい,"worth doing, rewarding; something to compete against",no,
+N3,坊っちゃん; 坊ちゃん,ぼっちゃん,son (of others),yes,N2
 N3,助け合う,たすけあう,"to help each other, to cooperate",no,
 N3,デリカシー,デリカシー,"tact, delicacy, sensitivity",no,
 N3,駆け込む,かけこむ,"to rush into, to run to for refuge",no,
@@ -5318,7 +5315,6 @@ N3,呼び鈴,よびりん,doorbell; call bell,no,
 N3,抜け出る,ぬけでる,"to slip out, to escape",no,
 N3,取り乱す,とりみだす,"to be upset, to lose composure",no,
 N3,ラブシーン,ラブシーン,"love scene, romantic scene",no,
-N3,売り飛ばす,うりとばす,"to sell off, to traffic",no,
 N3,ちぎれる,ちぎれる,"to be torn off, to come apart",no,
 N3,デリシャス,デリシャス,delicious,no,
 N3,バーサス,バーサス,versus,no,
